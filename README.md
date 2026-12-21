@@ -22,22 +22,9 @@
 
 # About Me
 
-My curiosity about data started with a simple question: **how do numbers explain real-world behavior?**
+I started with dashboards and SQL, asking **how numbers explain real-world behavior**. That curiosity pulled me into statistics, then machine learning, and now **agentic AI systems** that plan, reason, and act.
 
-What began with dashboards and exploratory analysis gradually turned into a deeper fascination with **statistics and mathematical reasoning** — understanding distributions, relationships between variables, and how patterns emerge from real data.
-
-Over time I became increasingly interested in **how machines learn from data**. I enjoy exploring how algorithms identify patterns, how features influence predictions, and how models generalize beyond the datasets they were trained on.
-
-This curiosity naturally led me from **data analytics into machine learning**, and now toward **artificial intelligence systems that can learn, reason, and assist with complex problems.**
-
-Today my interests revolve around:
-
-• discovering meaningful patterns hidden inside real-world datasets  
-• understanding the statistical foundations behind machine learning models  
-• experimenting with algorithms and improving model performance  
-• building intelligent systems that transform data into actionable insights  
-
-For me, data science is not just about tools — it is about **understanding how information becomes knowledge, and how knowledge becomes intelligent systems.**
+Today I build end-to-end projects: ML models served behind APIs, and multi-agent LLM workflows that turn messy inputs (documents, CSVs, web research, transactions) into decisions people can act on.
 
 ---
 
@@ -54,6 +41,30 @@ For me, data science is not just about tools — it is about **understanding how
 <img src="https://img.shields.io/badge/Artificial%20Intelligence-Building%20Systems-00C9A7?style=for-the-badge">
 
 </p>
+
+---
+
+# Featured Projects
+
+### Agentic AI & LLM Systems
+
+| Project | What it does | Stack |
+|---|---|---|
+| **[Agentic Deep Research System](https://github.com/Venkat450/Agentic-Deep-Research-System)** | An orchestrator agent runs Planner → Search → Writer → Email agents to turn one question into an 800–1500 word research report, then emails it. Traced end to end. | OpenAI Agents SDK · Gradio · Pydantic · SendGrid |
+| **[Agentic Fraud Investigation System](https://github.com/Venkat450/agentic-fraud-investigation-system)** | Combines ML fraud risk scoring with LangGraph agents (Risk, Analyst, Strategy) that investigate flagged transactions and write structured risk reports. | LangGraph · ML scoring · Vector DB · FastAPI |
+| **[Data Storyteller](https://github.com/Venkat450/Data-Story-Teller)** | Upload any CSV and get automated EDA, hypothesis tests, VIF, and charts, plus a GPT-4o analyst report that reads the charts and streams live. | FastAPI · Pandas · SciPy · Statsmodels · GPT-4o · Vercel |
+| **[TaxFlow: AI Tax Platform](https://github.com/Venkat450/tax-platform)** | A clickable prototype of a human-in-the-loop AI tax workflow: field-level AI confidence, source-document traceability, role-based review (CPA, client, reviewer), and an audit trail. | React · TypeScript · Vite |
+| **[Multimodal Document Q&A](https://github.com/Venkat450/Multimodal-Document-Analysis-and-Q-A-System)** | A RAG app over PDFs, Word files, spreadsheets, and images, with structured single- and multi-document summaries and a vector-store-backed Q&A. | LangChain · OpenAI Embeddings · Streamlit |
+| **[Sales AI Email Reply Engine](https://github.com/Venkat450/sales-ai-email-reply-engine)** | A webhook-driven agent that receives inbound email replies, writes an AI response, and sends it back without blocking the webhook. | FastAPI · BackgroundTasks · LLM agent · SendGrid |
+
+### Production ML Systems
+
+| Project | What it does | Stack |
+|---|---|---|
+| **[Dynamic Pricing & Demand Forecasting](https://github.com/Venkat450/dynamic-pricing-demand-forecasting-system)** | Forecasts product demand and recommends price changes from an elasticity model, with an API and a what-if simulation dashboard. | XGBoost · scikit-learn · FastAPI · Streamlit · Docker |
+| **[Grid Predictive Maintenance](https://github.com/Venkat450/grid-predictive-maintenance)** | Predicts rare equipment failures with imbalance handling, SHAP explanations, cost-weighted evaluation, and a FastAPI prediction service. | XGBoost · SHAP · FastAPI · pytest |
+
+<sub>More: [Anomaly Detection](https://github.com/Venkat450/business-metric-anomaly-detection-system) · [Customer Churn](https://github.com/Venkat450/Customer-Churn-Prediction) · [Hotel Reservation MLOps on GCP](https://github.com/Venkat450/Hotel-Reservation-Using-GCP) · [dbt Demo](https://github.com/Venkat450/DBT_DEMO) · [Paris Olympics Viz](https://github.com/Venkat450/Beyond_The_Podium---Paris-Olympics-Data-visualizations-main)</sub>
 
 ---
 
@@ -106,18 +117,29 @@ Used for data cleaning, exploratory analysis, statistical modeling, and visualiz
 
 </p>
 
-**Algorithms and methods:**
-
-- Linear & Logistic Regression  
-- Decision Trees & Random Forest  
-- Gradient Boosting (XGBoost, LightGBM)  
-- Support Vector Machines  
-- k-Nearest Neighbors  
-- Clustering (K-Means, Hierarchical, DBSCAN)  
-- Dimensionality Reduction (PCA, SVD)  
-- Model validation, feature engineering, and evaluation  
+**Methods:** regression, tree ensembles (XGBoost, LightGBM), SVM, clustering, PCA, time-series forecasting, imbalanced classification, SHAP explainability.
 
 Strong foundation in statistical reasoning, model interpretation, and performance analysis.
+
+---
+
+## Generative AI & Agents
+
+<p>
+
+<img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge">
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge">
+<img src="https://img.shields.io/badge/CrewAI-FF5A50?style=for-the-badge">
+<img src="https://img.shields.io/badge/OpenAI%20Agents%20SDK-412991?style=for-the-badge">
+<img src="https://img.shields.io/badge/RAG-111111?style=for-the-badge">
+<img src="https://img.shields.io/badge/Vector%20DBs-00C9A7?style=for-the-badge">
+<img src="https://img.shields.io/badge/MCP-111111?style=for-the-badge">
+<img src="https://img.shields.io/badge/Gradio-F97316?style=for-the-badge">
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white">
+
+</p>
+
+Multi-agent orchestration, tool-using agents, retrieval-augmented generation, and LLM apps with tracing.
 
 ---
 
@@ -224,11 +246,9 @@ Applied for statistical analysis, research workflows, and data exploration.
 
 # Current Focus
 
-Machine Learning  
-
-Artificial Intelligence  
-
-Building AI Projects  
+- Building **multi-agent systems** with LangGraph and CrewAI that hold up beyond demos (evaluation, tracing, guardrails)
+- **Human-in-the-loop AI**: confidence scores, traceability, and review workflows people can trust
+- Shipping ML as **APIs and deployed apps** (FastAPI, Docker, Vercel, cloud)
 
 ---
 
